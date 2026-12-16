@@ -32,10 +32,10 @@
         <section class="auth-panel" aria-labelledby="login-title">
             <div class="auth-form-wrap">
                 <h2 id="login-title">Welcome back</h2>
-                <p class="auth-subtitle">Choose your workspace, then sign in with your account.</p>
-                <p class="auth-message" id="auth-message" role="status" aria-live="polite"></p>
-                <form id="login-form">
-                    <fieldset class="role-choice">
+                <p class="auth-subtitle">CSUCC Smart Waste is a student thesis project. Choose your workspace and sign in with your project account.</p>
+                <p class="auth-message" id="auth-message" role="status" aria-live="polite">Sign-in requires JavaScript. If the form stays disabled, enable JavaScript and reload the page.</p>
+                <form id="login-form" method="post">
+                    <fieldset class="role-choice" disabled>
                         <legend>Sign in as</legend>
                         <label class="role-option">
                             <input type="radio" name="role" value="admin" required>
@@ -55,16 +55,16 @@
                     <div class="form-group">
                         <label for="username">Username</label>
                         <input id="username" name="username" type="text" autocomplete="username"
-                               placeholder="Enter your username" maxlength="64" required>
+                               placeholder="Enter your username" maxlength="64" required disabled>
                     </div>
                     <div class="form-group">
                         <label for="password">Password</label>
                         <input id="password" name="password" type="password" autocomplete="current-password"
-                               placeholder="Enter your password" required>
+                               placeholder="Enter your password" required disabled>
                     </div>
-                    <button class="btn-primary" id="login-button" type="submit">Sign in</button>
+                    <button class="btn-primary" id="login-button" type="submit" disabled>Sign in</button>
                 </form>
-                <p class="auth-note">Accounts are managed by the administrator. Contact your administrator if you need access.</p>
+                <p class="auth-note">For access or account help, contact the Smart Waste project administrator.</p>
             </div>
         </section>
     </main>

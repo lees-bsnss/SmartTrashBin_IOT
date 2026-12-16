@@ -55,6 +55,7 @@
   }
 
   async function start() {
+    setStatus('Checking administrator access…');
     try {
       var current = await window.SupabaseAuth.requireRole('admin');
       if (!current) return;
@@ -90,6 +91,10 @@
           createButton.disabled = false;
           createButton.textContent = 'Create account';
         }
+      });
+
+      form.querySelectorAll('[disabled]').forEach(function (control) {
+        control.disabled = false;
       });
 
       await loadAccounts();

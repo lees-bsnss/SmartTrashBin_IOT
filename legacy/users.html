@@ -29,7 +29,7 @@
                 <p>Create staff access for the Maintenance dashboard. Only an authenticated Admin can add accounts.</p>
             </div>
         </section>
-        <p class="status-message" id="account-status" role="status" aria-live="polite">Checking administrator access…</p>
+        <p class="status-message" id="account-status" role="status" aria-live="polite">Account creation requires JavaScript and a verified administrator session. If the form stays disabled, enable JavaScript and reload the page.</p>
 
         <section class="account-layout">
             <article class="glass">
@@ -39,23 +39,23 @@
                         <p>The username is used to sign in; no email address is needed.</p>
                     </div>
                 </div>
-                <form id="account-form">
+                <form id="account-form" method="post">
                     <div class="field">
                         <label for="full-name">Full name</label>
-                        <input id="full-name" name="full_name" type="text" maxlength="80" autocomplete="name" required>
+                        <input id="full-name" name="full_name" type="text" maxlength="80" autocomplete="name" required disabled>
                     </div>
                     <div class="field" style="margin-top:14px">
                         <label for="username">Username</label>
                         <input id="username" name="username" type="text" minlength="3" maxlength="32"
-                               pattern="[A-Za-z0-9_.\-]+" autocomplete="off" required>
+                               pattern="[A-Za-z0-9_.\-]+" autocomplete="off" required disabled>
                     </div>
                     <div class="field" style="margin-top:14px">
                         <label for="password">Temporary password</label>
                         <input id="password" name="password" type="password" minlength="8" maxlength="128"
-                               autocomplete="new-password" required>
+                               autocomplete="new-password" required disabled>
                     </div>
                     <div class="form-actions">
-                        <button class="primary-button" id="create-account" type="submit">Create account</button>
+                        <button class="primary-button" id="create-account" type="submit" disabled>Create account</button>
                     </div>
                 </form>
             </article>

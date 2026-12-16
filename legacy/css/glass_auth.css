@@ -187,12 +187,15 @@ input {
 }
 
 .auth-message {
-    display: none;
     margin: 0 0 16px;
     padding: 11px 13px;
     border-radius: 9px;
     font-size: .82rem;
     line-height: 1.45;
+}
+
+.auth-message[hidden] {
+    display: none;
 }
 
 .auth-message[data-kind="error"] {
